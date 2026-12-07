@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AU+SA+Guides&display=swap');
+
+*{
+    padding:0;
+    margin:0;
+}
+
+
+
+body {
+    background-image: url(https://imgs.search.brave.com/dFNKHZGp_DdfCPtnQwxwcNs58W0Zy9nf7gddzFi6Vc8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzE4LzNj/L2JmLzE4M2NiZmMz/NGIwZGNkZTM0OWUw/ZWUxMzJlYzIwOTVk/LmpwZw);
+    background-size: cover;
+    background-position: no-repeat;
+    height: 100vh;
+    color:cornflowerblue;
+    font-family: "Playwrite AU SA Guides";
+    padding: 22px;
+}
+
+button {
+    background-color: purple;
+    color: white;
+    border-radius: 10px;
+    transition: 0.4;
+}
+
+button:hover {
+    transform: scale(1.2);
+    background: blue;
+}
+    

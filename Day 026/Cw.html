@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Media Tasks</title>
+</head>
+<body>
+
+    <h2>1. Video with Fallback Content</h2>
+    <video controls width="400">
+        <source src="wrong-video.mp4" type="video/mp4">
+        Your browser does not support this video.
+    </video>
+
+    <hr>
+
+    <h2>2. Video with Picture-in-Picture Disabled</h2>
+    <video controls disablePictureInPicture width="400">
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support this video.
+    </video>
+
+    <hr>
+
+    <h2>3. Audio with preload="none"</h2>
+
+    <p>Audio 1</p>
+    <audio controls preload="none">
+        <source src="audio1.mp3" type="audio/mpeg">
+        Your browser does not support this audio.
+    </audio>
+
+    <br><br>
+
+    <p>Audio 2</p>
+    <audio controls preload="none">
+        <source src="audio2.mp3" type="audio/mpeg">
+        Your browser does not support this audio.
+    </audio>
+
+</body>
+</html>

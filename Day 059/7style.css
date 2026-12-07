@@ -1,0 +1,17 @@
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+div {
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    transition: 1s;
+}
+
+div:hover {
+    transform: rotate(90deg);
+}

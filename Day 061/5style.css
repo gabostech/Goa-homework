@@ -1,0 +1,14 @@
+.nga {
+    background-color: blue;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.8s;
+}
+
+.btn:hover {
+    background-color: red;
+    transform: scale(1.2) translateY(-10px);
+}

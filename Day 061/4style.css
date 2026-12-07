@@ -1,0 +1,10 @@
+.square {
+    width: 150px;
+    height: 150px;
+    background-color: blue;
+    transition: transform 1s;
+}
+
+.square:hover {
+    transform: rotate(90deg) scale(1.2);
+}

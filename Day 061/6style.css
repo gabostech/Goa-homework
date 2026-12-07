@@ -1,0 +1,40 @@
+.container {
+    display: flex;
+    gap: 30px;
+    padding: 50px;
+}
+
+.square {
+    width: 100px;
+    height: 100px;
+    transition: all 1.5s;
+    cursor: pointer;
+}
+
+.square1 {
+    background-color: red;
+}
+
+.square2 {
+    background-color: blue;
+}
+
+.square3 {
+    background-color: green;
+}
+
+.square:hover {
+    transform: translateX(30px) scale(1.2) rotate(45deg);
+}
+
+.square1:hover {
+    background-color: orange;
+}
+
+.square2:hover {
+    background-color: yellow;
+}
+
+.square3:hover {
+    background-color: purple;
+}

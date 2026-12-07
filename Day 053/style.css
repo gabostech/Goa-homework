@@ -1,0 +1,24 @@
+
+body {
+    background-color: #eaf7e6;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin: 10px;
+    border-radius: 15px;
+    width: 180px;
+    text-align: center;
+    box-shadow: 0 4px 10px #b8cbb2;
+}
+
+h2 {
+    color: #319447;
+}

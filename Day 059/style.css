@@ -1,0 +1,17 @@
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+div {
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    transition: 1s;
+}
+
+div:hover {
+    transform: scale(1.5);
+}

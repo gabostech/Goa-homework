@@ -1,0 +1,10 @@
+.square {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    transition: transform 0.5s;
+}
+
+.square:hover {
+    transform: translateX(100px);
+}

@@ -1,0 +1,32 @@
+body{
+    background-color: darkgrey;
+    color: black;
+    text-align: center;
+}
+
+header h1 {
+    color: greenyellow;
+    
+}
+
+header p {
+    font-size: 18px;
+    color: blue;
+}
+
+.card h2 {
+    max-width: 400px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.card h2 {
+    color: cadetblue;
+    font-size: 22px;
+}
+
+button {
+    color: blue;
+    border: 15px;
+    font-size: 25px;
+}

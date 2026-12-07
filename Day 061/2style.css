@@ -1,0 +1,7 @@
+.scale-btn {
+  transition: transform 0.3s ease;
+}
+
+.scale-btn:hover {
+  transform: scale(1.2);
+}

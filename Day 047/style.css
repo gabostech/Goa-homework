@@ -1,0 +1,23 @@
+
+.box {
+    width: 200px;
+    height: 100px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+#box1 {
+    background-color: #3498db; 
+    margin-bottom: 30px;   
+}
+
+
+#box2 {
+    background-color: #e74c3c; 
+}

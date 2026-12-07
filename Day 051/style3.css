@@ -1,0 +1,11 @@
+
+
+.chat {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: blue;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+}
